@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本转视频提示词"
+  short_description: "锁定原剧本义务、校验必要的几何和时序计划、编译逐段候选并按实际投喂字节独立审读"
+  default_prompt: "使用 $script-to-video-prompt 先冻结原稿与审美采用，分别核验身份、动作时序、分段站位与全局比例，再编译逐段提示词。区分计划、独立正文/审美审读、真实末帧接续与成片观察。"
